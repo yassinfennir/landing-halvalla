@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nettisivut halvalla — ammattimaiset kotisivut alkaen 399€ | elfennir.com</title>
+    <meta name="description" content="Ammattimaiset nettisivut alkaen 399€. Ei piilokustannuksia, ei kuukausimaksuja. Perinteiset toimistot veloittavat 2000-5000€ — meiltä saat saman laadun murto-osalla hinnasta.">
+    <meta name="keywords" content="nettisivut halvalla, edulliset kotisivut, halvat nettisivut, nettisivut edullisesti, verkkosivut halvalla, kotisivut halvalla">
+    <meta name="author" content="Yassin El Fennir — elfennir.com">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://elfennir.com/nettisivut-halvalla">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Nettisivut halvalla — ammattimaiset kotisivut alkaen 399€">
+    <meta property="og:description" content="Ei piilokustannuksia. Perinteiset toimistot 2000-5000€ — meiltä saat saman laadun alkaen 399€.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://elfennir.com/nettisivut-halvalla">
+    <meta property="og:locale" content="fi_FI">
+    <meta property="og:site_name" content="elfennir.com">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nettisivut halvalla — alkaen 399€">
+    <meta name="twitter:description" content="Ammattimaiset nettisivut murto-osalla perinteisten toimistojen hinnasta.">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "elfennir.com — Edulliset nettisivut",
+        "description": "Ammattimaiset nettisivut yrityksille alkaen 399€. Ei piilokustannuksia eikä kuukausimaksuja.",
+        "url": "https://elfennir.com/nettisivut-halvalla",
+        "email": "yassin@elfennir.com",
+        "areaServed": {
+            "@type": "Country",
+            "name": "Finland"
+        },
+        "priceRange": "399€ - 1199€",
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Edulliset nettisivupaketit",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "name": "Perus",
+                    "price": "399",
+                    "priceCurrency": "EUR"
+                },
+                {
+                    "@type": "Offer",
+                    "name": "Edistynyt",
+                    "price": "799",
+                    "priceCurrency": "EUR"
+                },
+                {
+                    "@type": "Offer",
+                    "name": "Premium",
+                    "price": "1199",
+                    "priceCurrency": "EUR"
+                }
+            ]
+        }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Miksi nettisivut ovat niin edulliset?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Käytämme moderneja työkaluja ja tehokkaita prosesseja, jotka mahdollistavat ammattimaisen laadun edulliseen hintaan. Ei turhia välikäsiä."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Onko laatu yhtä hyvä kuin kalliimmilla toimistoilla?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Kyllä! Käytämme samoja teknologioita kuin suuret toimistot. Edullisuus tulee tehokkuudesta, ei laadun kustannuksella."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Tuleeko piilokustannuksia?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ei koskaan. Hinta on kertamaksu. Ei kuukausimaksuja, ei ylläpitomaksuja, ei piilokuluja."
+                }
+            }
+        ]
+    }
+    </script>
+
+    <style>
+        *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+        :root{
+            --bg:#0a0a0f;
+            --bg2:#12121a;
+            --bg3:#1a1a2e;
+            --text:#e8e8f0;
+            --text2:#9999b0;
+            --accent:#10b981;
+            --accent2:#059669;
+            --red:#ef4444;
+            --orange:#f59e0b;
+            --radius:12px;
+            --max:1100px;
+        }
+        html{scroll-behavior:smooth;font-size:16px}
+        body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+        a{color:var(--accent);text-decoration:none}
+        a:hover{text-decoration:underline}
+
+        /* NAV */
+        .nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,10,15,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(16,185,129,.15);padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between}
+        .nav-logo{font-size:1.25rem;font-weight:700;color:#fff;letter-spacing:-.5px}
+        .nav-logo span{color:var(--accent)}
+        .nav-cta{background:var(--accent);color:#fff;padding:.6rem 1.4rem;border-radius:8px;font-weight:700;font-size:.9rem;transition:transform .2s,box-shadow .2s}
+        .nav-cta:hover{transform:translateY(-1px);box-shadow:0 4px 20px rgba(16,185,129,.4);text-decoration:none}
+
+        section{padding:5rem 2rem}
+        .container{max-width:var(--max);margin:0 auto}
+
+        .btn{display:inline-block;padding:.9rem 2rem;border-radius:8px;font-weight:700;font-size:1rem;transition:all .2s;cursor:pointer;border:none}
+        .btn-primary{background:var(--accent);color:#fff}
+        .btn-primary:hover{box-shadow:0 4px 25px rgba(16,185,129,.45);transform:translateY(-2px);text-decoration:none}
+        .btn-outline{background:transparent;color:var(--text);border:2px solid rgba(255,255,255,.15)}
+        .btn-outline:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+
+        /* HERO */
+        .hero{padding:8rem 2rem 5rem;text-align:center;background:linear-gradient(180deg,rgba(16,185,129,.06) 0%,transparent 60%)}
+        .hero-badge{display:inline-block;background:rgba(16,185,129,.12);color:var(--accent);padding:.4rem 1rem;border-radius:20px;font-size:.85rem;font-weight:600;margin-bottom:1.5rem;border:1px solid rgba(16,185,129,.2)}
+        .hero h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;line-height:1.15;margin-bottom:1rem;letter-spacing:-.5px}
+        .hero h1 span{background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+        .hero p{font-size:1.15rem;color:var(--text2);max-width:650px;margin:0 auto 2rem}
+        .hero-cta{display:inline-flex;gap:1rem;flex-wrap:wrap;justify-content:center}
+
+        .trust-bar{display:flex;justify-content:center;gap:2.5rem;flex-wrap:wrap;margin-top:3rem}
+        .trust-item{text-align:center}
+        .trust-item .num{font-size:1.8rem;font-weight:800;color:#fff}
+        .trust-item .label{font-size:.8rem;color:var(--text2);text-transform:uppercase;letter-spacing:1px}
+
+        /* COMPARISON */
+        .compare{background:var(--bg2)}
+        .compare h2{text-align:center;font-size:2rem;margin-bottom:.5rem}
+        .compare .sub{text-align:center;color:var(--text2);margin-bottom:3rem}
+        .compare-table{max-width:800px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.06)}
+        .compare-table .header{background:var(--bg3);padding:1rem;text-align:center;font-weight:700;font-size:.95rem;border-bottom:1px solid rgba(255,255,255,.06)}
+        .compare-table .header.highlight{background:rgba(16,185,129,.1);color:var(--accent)}
+        .compare-table .row{display:contents}
+        .compare-table .cell{padding:.8rem 1rem;text-align:center;font-size:.9rem;border-bottom:1px solid rgba(255,255,255,.04);background:var(--bg)}
+        .compare-table .cell.feature{text-align:left;color:var(--text2);font-weight:500}
+        .compare-table .cell.bad{color:var(--red)}
+        .compare-table .cell.good{color:var(--accent);font-weight:700}
+        .compare-table .cell.ok{color:var(--orange)}
+
+        /* WHAT YOU GET */
+        .included{background:var(--bg)}
+        .included h2{text-align:center;font-size:2rem;margin-bottom:3rem}
+        .included-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+        .included-card{background:var(--bg2);border-radius:var(--radius);padding:2.5rem 2rem;border:1px solid rgba(255,255,255,.06);position:relative;transition:transform .2s}
+        .included-card:hover{transform:translateY(-3px)}
+        .included-card.popular{border:2px solid var(--accent)}
+        .included-card.popular::before{content:"Paras hinta-laatu";position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;padding:.3rem 1rem;border-radius:20px;font-size:.8rem;font-weight:700;white-space:nowrap}
+        .included-card h3{font-size:1.2rem;margin-bottom:.5rem}
+        .included-card .price{font-size:2.8rem;font-weight:800;margin:.5rem 0}
+        .included-card .price span{font-size:1rem;color:var(--text2);font-weight:400}
+        .included-card .old-price{text-decoration:line-through;color:var(--red);font-size:1rem;font-weight:400}
+        .included-card ul{list-style:none;margin:1.5rem 0}
+        .included-card li{padding:.4rem 0;color:var(--text2);font-size:.95rem}
+        .included-card li::before{content:"\2713 ";color:var(--accent);font-weight:700}
+        .included-card .btn{width:100%;text-align:center}
+        .included-card .savings{display:inline-block;background:rgba(16,185,129,.1);color:var(--accent);padding:.3rem .8rem;border-radius:6px;font-size:.85rem;font-weight:600;margin-top:.5rem}
+
+        /* NO MONTHLY */
+        .no-monthly{background:var(--bg2);text-align:center}
+        .no-monthly h2{font-size:2rem;margin-bottom:1rem}
+        .no-monthly p{color:var(--text2);font-size:1.1rem;max-width:600px;margin:0 auto 2rem}
+        .no-monthly-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem;max-width:850px;margin:0 auto}
+        .nm-card{background:var(--bg3);border-radius:var(--radius);padding:2rem;border:1px solid rgba(255,255,255,.06)}
+        .nm-card .icon{font-size:2rem;margin-bottom:.8rem}
+        .nm-card h3{margin-bottom:.5rem;font-size:1.05rem}
+        .nm-card p{color:var(--text2);font-size:.9rem}
+
+        /* DEMOS */
+        .demos h2{text-align:center;font-size:2rem;margin-bottom:.5rem}
+        .demos .sub{text-align:center;color:var(--text2);margin-bottom:3rem}
+        .demo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+        .demo-card{background:var(--bg2);border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.06);transition:transform .2s}
+        .demo-card:hover{transform:translateY(-3px)}
+        .demo-img{width:100%;height:180px;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:3rem}
+        .demo-info{padding:1.5rem}
+        .demo-info h3{margin-bottom:.3rem}
+        .demo-info p{color:var(--text2);font-size:.9rem;margin-bottom:1rem}
+        .demo-info a{font-weight:600;font-size:.9rem}
+
+        /* TESTIMONIALS */
+        .testimonials{background:var(--bg2)}
+        .testimonials h2{text-align:center;font-size:2rem;margin-bottom:3rem}
+        .test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+        .test-card{background:var(--bg3);border-radius:var(--radius);padding:2rem;border:1px solid rgba(255,255,255,.06)}
+        .test-card .stars{color:var(--orange);margin-bottom:1rem;font-size:1.1rem}
+        .test-card blockquote{font-style:italic;color:var(--text2);margin-bottom:1rem;font-size:.95rem;line-height:1.7}
+        .test-card .author{font-weight:700;font-size:.9rem}
+        .test-card .role{color:var(--text2);font-size:.8rem}
+
+        /* FAQ */
+        .faq h2{text-align:center;font-size:2rem;margin-bottom:3rem}
+        .faq-list{max-width:750px;margin:0 auto}
+        .faq-item{border-bottom:1px solid rgba(255,255,255,.06);padding:1.5rem 0}
+        .faq-item h3{font-size:1.05rem;margin-bottom:.5rem}
+        .faq-item p{color:var(--text2);font-size:.95rem}
+
+        /* CTA */
+        .cta-final{text-align:center;background:linear-gradient(180deg,transparent 0%,rgba(16,185,129,.06) 100%)}
+        .cta-final h2{font-size:2rem;margin-bottom:1rem}
+        .cta-final p{color:var(--text2);margin-bottom:2rem;font-size:1.05rem}
+        .contact-form{max-width:500px;margin:2rem auto 0;text-align:left}
+        .contact-form label{display:block;font-size:.85rem;color:var(--text2);margin-bottom:.3rem;margin-top:1rem}
+        .contact-form input,.contact-form textarea,.contact-form select{width:100%;padding:.8rem 1rem;border-radius:8px;border:1px solid rgba(255,255,255,.1);background:var(--bg2);color:var(--text);font-size:1rem;font-family:inherit}
+        .contact-form input:focus,.contact-form textarea:focus,.contact-form select:focus{outline:none;border-color:var(--accent)}
+        .contact-form textarea{height:100px;resize:vertical}
+        .contact-form .btn{margin-top:1.5rem;width:100%;text-align:center}
+
+        footer{text-align:center;padding:3rem 2rem;border-top:1px solid rgba(255,255,255,.06);color:var(--text2);font-size:.85rem}
+        footer a{color:var(--accent)}
+
+        @media(max-width:768px){
+            .nav{padding:.8rem 1rem}
+            section{padding:3.5rem 1.2rem}
+            .hero{padding:6rem 1.2rem 3rem}
+            .compare-table{grid-template-columns:1fr 1fr 1fr;font-size:.8rem}
+            .compare-table .cell,.compare-table .header{padding:.6rem .5rem}
+            .included-grid,.demo-grid,.test-grid{grid-template-columns:1fr}
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+    <div class="nav-logo">elfennir<span>.com</span></div>
+    <a href="#aloita" class="nav-cta">Aloita tänään</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-badge">Säästä jopa 80% perinteiseen toimistoon verrattuna</div>
+        <h1>Ammattimaiset nettisivut<br><span>alkaen 399&euro;</span> — ei piilokustannuksia</h1>
+        <p>Perinteiset toimistot veloittavat 2000-5000&euro;. Meiltä saat saman ammattimaisen laadun murto-osalla hinnasta. Ei kuukausimaksuja. Ei yllätyksiä.</p>
+        <div class="hero-cta">
+            <a href="#aloita" class="btn btn-primary">Aloita tänään — 399&euro;</a>
+            <a href="#vertailu" class="btn btn-outline">Katso vertailu</a>
+        </div>
+        <div class="trust-bar">
+            <div class="trust-item"><div class="num">399&euro;</div><div class="label">Alkaen</div></div>
+            <div class="trust-item"><div class="num">0&euro;</div><div class="label">Kuukausimaksu</div></div>
+            <div class="trust-item"><div class="num">48h</div><div class="label">Toimitusaika</div></div>
+            <div class="trust-item"><div class="num">80%</div><div class="label">Halvempi</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section class="compare" id="vertailu">
+    <div class="container">
+        <h2>Vertailu: perinteinen toimisto vs. elfennir.com</h2>
+        <p class="sub">Sama laatu, murto-osa hinnasta. Katso itse.</p>
+        <div class="compare-table">
+            <div class="header">Ominaisuus</div>
+            <div class="header">Perinteinen toimisto</div>
+            <div class="header highlight">elfennir.com</div>
+
+            <div class="cell feature">Hinta</div>
+            <div class="cell bad">2 000 - 5 000&euro;</div>
+            <div class="cell good">399 - 1 199&euro;</div>
+
+            <div class="cell feature">Toimitusaika</div>
+            <div class="cell bad">4-8 viikkoa</div>
+            <div class="cell good">48 tuntia</div>
+
+            <div class="cell feature">Kuukausimaksut</div>
+            <div class="cell bad">50-200&euro;/kk</div>
+            <div class="cell good">0&euro;/kk</div>
+
+            <div class="cell feature">Mobiiliystävällinen</div>
+            <div class="cell ok">Useimmiten</div>
+            <div class="cell good">Aina 100%</div>
+
+            <div class="cell feature">SEO-optimoitu</div>
+            <div class="cell bad">Lisämaksullinen</div>
+            <div class="cell good">Sisältyy (799&euro;+)</div>
+
+            <div class="cell feature">SSL-sertifikaatti</div>
+            <div class="cell ok">Yleensä lisämaksu</div>
+            <div class="cell good">Sisältyy ilmaiseksi</div>
+
+            <div class="cell feature">Hosting</div>
+            <div class="cell bad">Erillinen maksu</div>
+            <div class="cell good">Sisältyy hintaan</div>
+
+            <div class="cell feature">Muutospyynnöt</div>
+            <div class="cell bad">50-100&euro;/tunti</div>
+            <div class="cell good">Ilmaisia kunnes OK</div>
+
+            <div class="cell feature">AI-chatbot</div>
+            <div class="cell bad">Ei saatavilla</div>
+            <div class="cell good">Saatavilla (1199&euro;)</div>
+        </div>
+    </div>
+</section>
+
+<!-- NO MONTHLY FEES -->
+<section class="no-monthly">
+    <div class="container">
+        <h2>Ei kuukausimaksuja — ikinä</h2>
+        <p>Maksat kerran ja sivusto on sinun. Ei piilomaksuja, ei ylläpitomaksuja, ei lukittuja sopimuksia.</p>
+        <div class="no-monthly-grid">
+            <div class="nm-card">
+                <div class="icon">&#128176;</div>
+                <h3>Kertamaksu</h3>
+                <p>Maksat vain kerran. 399&euro;, 799&euro; tai 1199&euro;. Saat rahat takaisin jo muutamalla uudella asiakkaalla.</p>
+            </div>
+            <div class="nm-card">
+                <div class="icon">&#128274;</div>
+                <h3>Ei lukittuja sopimuksia</h3>
+                <p>Et sitoudu mihinkään. Jos haluat vaihtaa palveluntarjoajaa, sivusto on sinun.</p>
+            </div>
+            <div class="nm-card">
+                <div class="icon">&#128640;</div>
+                <h3>Ilmainen hosting</h3>
+                <p>Nopea ja luotettava hosting sisältyy jokaiseen pakettiin. Ei erillisiä palvelinmaksuja.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHAT'S INCLUDED (PRICING) -->
+<section class="included" id="paketit">
+    <div class="container">
+        <h2>Mitä saat jokaisessa paketissa</h2>
+        <div class="included-grid">
+            <div class="included-card">
+                <h3>Perus</h3>
+                <div class="old-price">Toimistoilla 1 500-2 000&euro;</div>
+                <div class="price">399&euro; <span>kertamaksu</span></div>
+                <div class="savings">Säästät jopa 1 600&euro;</div>
+                <ul>
+                    <li>Ammattimainen yrityssivusto</li>
+                    <li>Mobiiliystävällinen design</li>
+                    <li>Yhteystietolomake</li>
+                    <li>Google Maps</li>
+                    <li>SSL-sertifikaatti</li>
+                    <li>Hosting sisältyy</li>
+                    <li>Valmiina 48 tunnissa</li>
+                </ul>
+                <a href="#aloita" class="btn btn-outline">Aloita — 399&euro;</a>
+            </div>
+            <div class="included-card popular">
+                <h3>Edistynyt</h3>
+                <div class="old-price">Toimistoilla 3 000-4 000&euro;</div>
+                <div class="price">799&euro; <span>kertamaksu</span></div>
+                <div class="savings">Säästät jopa 3 200&euro;</div>
+                <ul>
+                    <li>Kaikki peruspaketista</li>
+                    <li>SEO-optimointi (Google 1. sivu)</li>
+                    <li>Google My Business</li>
+                    <li>5 alasivua</li>
+                    <li>Nopea latausaika (&lt;2s)</li>
+                    <li>Analytiikka ja seuranta</li>
+                    <li>Valmiina 48-72 tunnissa</li>
+                </ul>
+                <a href="#aloita" class="btn btn-primary">Suosituin — 799&euro;</a>
+            </div>
+            <div class="included-card">
+                <h3>Premium</h3>
+                <div class="old-price">Toimistoilla 5 000-8 000&euro;</div>
+                <div class="price">1199&euro; <span>kertamaksu</span></div>
+                <div class="savings">Säästät jopa 6 800&euro;</div>
+                <ul>
+                    <li>Kaikki edistyneestä</li>
+                    <li>AI-chatbot asiakaspalveluun</li>
+                    <li>Ajanvarausjärjestelmä</li>
+                    <li>Automaattiset sähköpostit</li>
+                    <li>Rajaton määrä alasivuja</li>
+                    <li>3kk ilmainen tuki</li>
+                    <li>Valmiina 3-5 päivässä</li>
+                </ul>
+                <a href="#aloita" class="btn btn-outline">Aloita — 1199&euro;</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DEMOS -->
+<section class="demos" id="esimerkit">
+    <div class="container">
+        <h2>Katso, mitä 399-1199 eurolla saa</h2>
+        <p class="sub">Aitoja esimerkkejä — ei stockkuvia tai lupauksia. Oikeita sivustoja oikeille yrityksille.</p>
+        <div class="demo-grid">
+            <div class="demo-card">
+                <div class="demo-img">&#127860;</div>
+                <div class="demo-info">
+                    <h3>Ravintola Pinokkio</h3>
+                    <p>Ravintolasivusto ruokalistoineen.</p>
+                    <a href="https://pinokkioravintola.netlify.app" target="_blank" rel="noopener">Katso demo &rarr;</a>
+                </div>
+            </div>
+            <div class="demo-card">
+                <div class="demo-img">&#127869;</div>
+                <div class="demo-info">
+                    <h3>Ravintola Dinar</h3>
+                    <p>Moderni ravintolasivusto.</p>
+                    <a href="https://dinarravintola.netlify.app" target="_blank" rel="noopener">Katso demo &rarr;</a>
+                </div>
+            </div>
+            <div class="demo-card">
+                <div class="demo-img">&#128663;</div>
+                <div class="demo-info">
+                    <h3>Autokorjaamo Mekon</h3>
+                    <p>Palveluhinnasto ja yhteydenotto.</p>
+                    <a href="https://mekon-demo.netlify.app" target="_blank" rel="noopener">Katso demo &rarr;</a>
+                </div>
+            </div>
+            <div class="demo-card">
+                <div class="demo-img">&#127843;</div>
+                <div class="demo-info">
+                    <h3>Kazumi Sushi</h3>
+                    <p>Sushi-ravintolan tyylikäs sivusto.</p>
+                    <a href="https://kazumi.netlify.app" target="_blank" rel="noopener">Katso demo &rarr;</a>
+                </div>
+            </div>
+            <div class="demo-card">
+                <div class="demo-img">&#128187;</div>
+                <div class="demo-info">
+                    <h3>Nordic Globe</h3>
+                    <p>Siivousyrityksen ammattisivut.</p>
+                    <a href="https://nordicglobe.co" target="_blank" rel="noopener">Katso demo &rarr;</a>
+                </div>
+            </div>
+            <div class="demo-card">
+                <div class="demo-img">&#127968;</div>
+                <div class="demo-info">
+                    <h3>Fudis House</h3>
+                    <p>Pizza- ja kebab-ravintola.</p>
+                    <a href="https://fudishouse.com" target="_blank" rel="noopener">Katso demo &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+    <div class="container">
+        <h2>Mitä asiakkaamme sanovat hinnasta</h2>
+        <div class="test-grid">
+            <div class="test-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>"Sain edullisemmin paremmat sivut kuin kilpailijani joka maksoi toimistolle 3000 euroa. Suosittelen!"</blockquote>
+                <div class="author">Mikko T.</div>
+                <div class="role">Ravintoloitsija, Helsinki</div>
+            </div>
+            <div class="test-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>"399 eurolla sain ammattimaisen sivuston kahdessa päivässä. Vanha toimistoni olisi veloittanut 2000 euroa ja kuukauden odotusta."</blockquote>
+                <div class="author">Anna K.</div>
+                <div class="role">Kampaamoyrittäjä, Espoo</div>
+            </div>
+            <div class="test-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>"Ei kuukausimaksuja, ei piilomaksuja. Maksin 799 euroa ja sivusto on täydellinen. Paras hinta-laatu suhde mitä löysin."</blockquote>
+                <div class="author">Jari L.</div>
+                <div class="role">Autokorjaamon omistaja, Turku</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+    <div class="container">
+        <h2>Usein kysytyt kysymykset</h2>
+        <div class="faq-list">
+            <div class="faq-item">
+                <h3>Miksi nettisivut ovat niin edulliset?</h3>
+                <p>Käytämme moderneja työkaluja ja tehokkaita prosesseja. Ei turhia välikäsiä, ei tarpeetonta palaveeramista. Tehokkuus mahdollistaa edulliset hinnat ilman laadun kustannuksella tinkimistä.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Onko laatu yhtä hyvä kuin kalliimmilla toimistoilla?</h3>
+                <p>Kyllä! Käytämme samoja teknologioita (React, Tailwind) kuin suuret toimistot. Sivusto on nopea, mobiiliystävällinen ja SEO-optimoitu — aivan kuten kalliimmalla tehtynä.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Tuleeko piilokustannuksia?</h3>
+                <p>Ei koskaan. Hinta on kertamaksu. Hosting sisältyy. Ei kuukausimaksuja, ei ylläpitomaksuja. Ainoa erillinen kulu on domain (~10-15&euro;/vuosi).</p>
+            </div>
+            <div class="faq-item">
+                <h3>Kuinka nopeasti sivusto on valmis?</h3>
+                <p>Peruspaketti 48 tunnissa. Edistynyt 48-72 tuntia. Premium 3-5 arkipäivää.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Entä jos en ole tyytyväinen?</h3>
+                <p>Teemme muutoksia kunnes olet 100% tyytyväinen. Muutospyynnöt sisältyvät hintaan.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Voinko päivittää sivustoa myöhemmin?</h3>
+                <p>Kyllä! Opastamme päivityksissä tai hoidamme ne puolestasi. Pienet muutokset (tekstit, kuvat) ilman lisämaksua.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA + FORM -->
+<section class="cta-final" id="aloita">
+    <div class="container">
+        <h2>Aloita tänään — ammattimaiset nettisivut alkaen 399&euro;</h2>
+        <p>Kerro yrityksestäsi ja vastaamme tunnin sisällä ilmaisella tarjouksella.</p>
+        <form class="contact-form" action="mailto:yassin@elfennir.com" method="POST" enctype="text/plain">
+            <label for="name">Nimi *</label>
+            <input type="text" id="name" name="name" required placeholder="Matti Meikäläinen">
+
+            <label for="email">Sähköposti *</label>
+            <input type="email" id="email" name="email" required placeholder="matti@yritys.fi">
+
+            <label for="phone">Puhelinnumero</label>
+            <input type="tel" id="phone" name="phone" placeholder="+358 40 123 4567">
+
+            <label for="business">Yrityksen nimi / toimiala *</label>
+            <input type="text" id="business" name="business" required placeholder="Yritys Oy, Helsinki">
+
+            <label for="package">Kiinnostava paketti</label>
+            <select id="package" name="package">
+                <option value="perus">Perus — 399&euro;</option>
+                <option value="edistynyt" selected>Edistynyt — 799&euro; (suosituin)</option>
+                <option value="premium">Premium — 1199&euro;</option>
+                <option value="en-tiedä">En tiedä vielä</option>
+            </select>
+
+            <label for="message">Lisätietoja</label>
+            <textarea id="message" name="message" placeholder="Kerro mitä tarvitset..."></textarea>
+
+            <button type="submit" class="btn btn-primary">Pyydä ilmainen tarjous</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 elfennir.com — Edulliset ja ammattimaiset nettisivut yrityksille</p>
+    <p style="margin-top:.5rem"><a href="mailto:yassin@elfennir.com">yassin@elfennir.com</a> &middot; <a href="https://elfennir.com">elfennir.com</a></p>
+</footer>
+
+</body>
+</html>
